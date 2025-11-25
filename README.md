@@ -43,58 +43,35 @@ Domains
 
 ---
 
-## 📌 Featured Projects
+Featured Projects
 
-### 🔭 **NASA Space Apps Challenge — Exoplanet Detection with AI**
+ **NASA Space Apps Challenge — Exoplanet Detection with AI**
 - Built an AI-based solution for detecting exoplanets using NASA datasets  
 - Worked on data preprocessing & feature extraction  
-- 📌 *Python, ML, scientific data processing*
+- *Python, ML, scientific data processing*
 
 ---
 
-### 🌬 **Aerodynamics Simulation — SJTU**
+**Aerodynamics Simulation — SJTU**
 - Automated aerodynamic analysis & visualization (MATLAB + Python)  
 - Created custom scripts for engineering-grade plots
 
 ---
 
-### 🧮 **Numerical Algorithms in Fortran — MAI**
+**Numerical Algorithms in Fortran — MAI**
 - Developed & evaluated iterative numerical algorithms  
 - Designed accurate and efficient scientific modules
 
 ---
 
-## 📊 GitHub Analytics
 
-### ⭐ **General Stats**
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your_username&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your_username&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
----
-
-## 🔥 GitHub Contributions Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=your_username&bg_color=ffffff&color=2e2e2e&line=006aff&point=1f6feb&area=true&hide_border=true"/>
-</p>
-
----
-
-## 🏆 GitHub Achievements
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=your_username&theme=flat&no-frame=true&row=1&margin-w=15"/>
-</p>
-
----
 
 ## 📫 Contact Me
 
-📧 Email: **your.email@example.com**  
-🔗 LinkedIn: **your-linkedIn-link**  
+📧 Email: **vi20051208@gmail.com**  
 📍 Location: Shanghai → Moscow (Spring 2026)
 
 ---
 
-<h3 align="center">⭐ “Engineering is just code applied to the real world.” ⭐</h3>
+
 # ValentinaIvanova
